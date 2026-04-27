@@ -1,0 +1,73 @@
+{
+  "actualaddress": "B212, Ch Hukam Singh Marg, West Sadatpur Extn, Sadatpur, Karawal Nagar, New Delhi, Delhi, 110094, India",
+  "otpstatus": null,
+  "village": "2-Sadat pur Extn.",
+  "endlat": 28.7230711,
+  "surveyor": "110878 - (Yogesh Kumar Sambhriya)",
+  "audioanswers": [
+    [
+      "45",
+      "AGE"
+    ],
+    [
+      "2-FEMALE",
+      "GENDER"
+    ],
+    [
+      "1-MOHAN SINGH BISHT",
+      "Next MLA_70-KARAWAL NAGAR"
+    ],
+    [
+      "9-ANY CANDIDATE FROM BJP",
+      "Next CM"
+    ],
+    [
+      "1-BJP",
+      "LAST VOTED VS"
+    ],
+    [
+      "1-BJP",
+      "LAST VOTED LS_2-NORTH EAST DELHI"
+    ],
+    [
+      "1-BJP",
+      "NEXT VOTING VS"
+    ],
+    [
+      "9717764583",
+      "MOBILE NO"
+    ],
+    [
+      "5-OBC (DIFFERENT)",
+      "CASTE_70-KARAWAL NAGAR"
+    ],
+    [
+      "4-UP",
+      "COMMUNITY"
+    ]
+  ],
+  "startlong": 77.26597,
+  "startlat": 28.7230243,
+  "village_distance": "1,526,255",
+  "timedifference": "387 seconds",
+  "id1": 14361648,
+  "movement": "26",
+  "tldetails": "5-GAJENDRA SINGH",
+  "village_longitude": 74.12399599999999,
+  "date": "11-Jan-2025",
+  "vflag": 1,
+  "endlong": 77.2657113,
+  "task_id": "379930",
+  "audiourls": [
+    [
+      "5-GAJENDRA SINGH",
+      "http://pnndsrvctvt.com:8888/Survey/AUDIO/SURVEY_14361648_1736587662392_148879.mp3",
+      "FR NAME"
+    ]
+  ],
+  "meta": {
+    "datetime": 1
+  },
+  "time": "14:06:45",
+  "village_latitude": 15.2993265
+}
